@@ -4,6 +4,7 @@ Hierbij springt de knop omhoog en schudt hij voordat het naar beneden valt.
 Ik heb hiervoor translateY gebruikt en rotate.
 
 * 2
+Bij deze knop verkleint de knop wanneer je erop klikt, vergroot hij en gaat daarna weer naar normaal.
 Ik heb hierbij scale gebruikt om de knop te verkleinen, daarna vergroten en het weer naar normaal terug te zetten.
 
 * 3
